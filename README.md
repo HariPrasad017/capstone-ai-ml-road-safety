@@ -56,3 +56,10 @@ Each part folder is self-contained with its own `README.md`, setup
 instructions, and dependencies. Start with whichever part you're
 interested in — no need to run them in order to understand any single part,
 though Parts 2–4 do depend on `cleaned_data.csv` produced in Part 1.
+
+
+**🔗 Project Link:**
+
+- 🌐 [Live Streamlit Application – Try the Project](https://capstone-ai-ml-road-safety-lwf8mdmukcukzapzxlpf2r.streamlit.app/)
+
+
